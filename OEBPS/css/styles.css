@@ -38,7 +38,7 @@ text-align:center;
   width: 60%;
   margin: auto;
   padding: 30px;
-  text-align: center;
+  text-align: left;
 }
 
 .my-wage h1 {
@@ -61,7 +61,7 @@ text-align:center;
 
 .red-wheelbarrow,
 .the-swing {
-    text-align: center;
+    text-align: left;
     width: 80%;
     margin: auto;
 }
