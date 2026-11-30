@@ -1,0 +1,56 @@
+body {
+    font-family: "Garamond";
+    background-color: white;
+    color: black;
+}
+
+.navigation {
+    background-color: #222222;
+}
+
+nav a {
+    color: white;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #CBDCEB;
+    color: white;
+}
+
+.splash {
+    background-color: #eeeeee;
+    box-shadow: 1px 2px grey;
+}
+
+h1 {
+    color: #CBDCEB;
+}
+
+h2 {
+    font-weight: bold;
+}
+
+.poem-box {
+    background-color: #eeeeee;
+    border: 1px solid grey;
+}
+
+.poem-box p {
+    font-style: italic;
+}
+
+.poem-link {
+    background-color: #CBDCEB;
+    color: white;
+}
+
+.poem-link:hover {
+    background-color: grey;
+    color: white;
+}
+
+.footer {
+    background-color: #222222;
+    color: white;
+}
