@@ -14,7 +14,7 @@ nav a {
 }
 
 nav a:hover {
-    background-color: #CBDCEB;
+    background-color: #1573c5;
     color: white;
 }
 
@@ -24,7 +24,7 @@ nav a:hover {
 }
 
 h1 {
-    color: #CBDCEB;
+    color: #1573c5;
 }
 
 h2 {
@@ -41,7 +41,7 @@ h2 {
 }
 
 .poem-link {
-    background-color: #CBDCEB;
+    background-color: #1573c5;
     color: white;
 }
 
