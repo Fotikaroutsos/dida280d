@@ -14,24 +14,10 @@
 font-family:Arial, sans-serif;
 font-weight:normal;
 font-style:normal;
-font-size:1.0em;
-hyphens:none;
 }
 
 .Body {
 font-family:"Goudy Old Style", serif;
-font-size:1.5em;
-line-height:1em;
-margin-left:0;
-text-indent:0;
-}
-
-.poem {
-margin-top:2em;
-}
-
-.p1 {
-text-align:center;
 }
 
 .my-wage {
@@ -39,46 +25,4 @@ text-align:center;
   margin: auto;
   padding: 30px;
   text-align: left;
-}
-
-.my-wage h1 {
-  font-size: 28px;
-  font-weight: bold;
-  margin-bottom: 10px;
-}
-
-.my-wage h2 {
-  font-size: 22px;
-  font-weight: normal;
-  margin-bottom: 30px;
-}
-
-.my-wage p {
-  font-size: 24px;
-  margin-top: 0;
-  margin-bottom: 8px;
-}
-
-.red-wheelbarrow,
-.the-swing {
-    text-align: left;
-    width: 30%;
-    margin: auto;
-}
-.the-swing {
-    text-align: left;
-    max-width: 500px;
-    margin: 30px auto;
-}
-
-.the-swing h1 {
-    font-size: 24px;
-    margin-bottom: 5px;
-}
-
-.the-swing p {
-    font-size: 18px;
-    line-height: 1.4;
-    margin-top: 0;
-    margin-bottom: 4px;
 }
