@@ -1,28 +1,13 @@
-@font-face {
-	font-family: Garamond;
-	font-style: normal;
-	font-weight: normal;
-	src: url("../font/arial.ttf");
-}
-@font-face {
-	font-family: Georgia;
-	font-style: normal;
-	font-weight: normal;
-	src: url("../font/GOUDOS.TTF");
-}
 .Base {
-font-family:Garamond, sans-serif;
-font-weight:normal;
-font-style:normal;
+  font-family: Garamond, serif;
+  font-weight: normal;
+  font-style: normal;
+}
+
+h1.Base {
+  font-weight: bold;
 }
 
 .Body {
-font-family:"Georgia", serif;
-}
-
-.my-wage {
-  width: 50%;
-  margin: auto;
-  padding: 30px;
-  text-align: left;
+  font-family: Georgia, serif;
 }
