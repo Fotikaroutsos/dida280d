@@ -76,3 +76,6 @@ h2 {
 .citations h2 {
     font-weight: normal;
 }
+.citations p {
+    font-family: Georgia, serif;
+}
